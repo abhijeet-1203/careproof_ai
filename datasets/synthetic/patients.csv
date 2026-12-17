@@ -1,0 +1,101 @@
+code,name,age,gender,conditions,monitoring_frequency,tier,monitoring_status
+CP-P001,Karan Mehta,47,female,['Arrhythmia'],daily,average,monitored
+CP-P002,Reyansh Patil,48,male,"['Hypertension', 'Congestive heart failure']",q6h,poor,monitored
+CP-P003,Kavya Mehta,87,male,['General frailty'],q8h,poor,monitored
+CP-P004,Sara Gupta,45,other,"['Type 2 Diabetes', 'Stroke rehabilitation']",q8h,poor,monitored
+CP-P005,Rudra Reddy,27,female,"['Palliative care', 'Hypertension']",q4h,average,monitored
+CP-P006,Navya Bhat,80,female,"['Hypertension', 'COPD']",q8h,strong,monitored
+CP-P007,Rudra Pillai,39,male,['Asthma'],q4h,strong,monitored
+CP-P008,Sneha Kadam,68,other,"['Post-operative recovery', 'Arrhythmia']",q6h,average,monitored
+CP-P009,Aarav Bhat,71,male,"['Asthma', 'Congestive heart failure', 'Arrhythmia']",q8h,strong,monitored
+CP-P010,Ananya Joshi,64,other,['Arrhythmia'],q8h,strong,monitored
+CP-P011,Rudra Joshi,62,female,"['Palliative care', 'Asthma']",q8h,average,monitored
+CP-P012,Ananya Chavan,45,other,"['Post-operative recovery', 'Chronic kidney disease']",q4h,average,monitored
+CP-P013,Reyansh Nair,77,other,['COPD'],q4h,strong,monitored
+CP-P014,Anika Singh,33,other,['Palliative care'],q6h,strong,monitored
+CP-P015,Advik Joshi,71,other,['Palliative care'],q6h,poor,monitored
+CP-P016,Saanvi Reddy,65,other,['Chronic kidney disease'],q4h,average,monitored
+CP-P017,Kabir Kulkarni,51,other,['COPD'],q4h,average,monitored
+CP-P018,Rohan Pillai,70,female,['Hypertension'],q6h,poor,monitored
+CP-P019,Ishaan Deshpande,74,male,['Arrhythmia'],q8h,average,monitored
+CP-P020,Ishaan Kadam,64,female,"['Chronic kidney disease', 'COPD', 'Post-operative recovery']",q8h,average,monitored
+CP-P021,Meera Das,63,other,"['Congestive heart failure', 'Arrhythmia', 'Chronic kidney disease']",q6h,strong,monitored
+CP-P022,Sara Pillai,42,other,['Arrhythmia'],q6h,strong,monitored
+CP-P023,Rudra Menon,84,other,['Arrhythmia'],q6h,average,monitored
+CP-P024,Radha Naik,67,other,['Asthma'],q6h,average,monitored
+CP-P025,Vihaan Mehta,68,other,"['Arrhythmia', 'Palliative care']",q8h,average,monitored
+CP-P026,Navya Singh,56,other,"['Type 2 Diabetes', 'Arrhythmia']",q6h,strong,monitored
+CP-P027,Saanvi Patil,91,female,['Post-operative recovery'],q4h,poor,monitored
+CP-P028,Ayaan Mehta,85,other,['Hypertension'],q4h,average,monitored
+CP-P029,Vikram Pillai,87,female,"['Chronic kidney disease', 'Congestive heart failure']",q6h,average,monitored
+CP-P030,Kabir Verma,48,female,['Hypertension'],q8h,average,monitored
+CP-P031,Sara Pillai,78,other,['Palliative care'],q8h,average,monitored
+CP-P032,Kabir Verma,66,male,['Stroke rehabilitation'],q4h,average,monitored
+CP-P033,Sara Kulkarni,52,female,"['Hypertension', 'Congestive heart failure', 'Chronic kidney disease']",q8h,average,monitored
+CP-P034,Rohan Kulkarni,34,other,['Palliative care'],q8h,strong,monitored
+CP-P035,Nisha Nair,86,female,"['Chronic kidney disease', 'Type 2 Diabetes', 'Arrhythmia']",daily,poor,monitored
+CP-P036,Vikram Sharma,51,other,"['Hypertension', 'Palliative care']",q8h,poor,monitored
+CP-P037,Anika Gupta,47,female,['Stroke rehabilitation'],daily,strong,monitored
+CP-P038,Kavya Naik,74,other,"['Chronic kidney disease', 'Stroke rehabilitation']",q8h,average,monitored
+CP-P039,Saanvi Singh,68,female,['Hypertension'],q6h,average,monitored
+CP-P040,Karan Patil,55,other,['Type 2 Diabetes'],q4h,strong,monitored
+CP-P041,Vihaan Das,65,female,"['Palliative care', 'Post-operative recovery']",daily,strong,monitored
+CP-P042,Myra Mehta,30,male,['General frailty'],daily,average,monitored
+CP-P043,Lakshmi Joshi,83,female,"['Asthma', 'Chronic kidney disease']",q6h,strong,monitored
+CP-P044,Myra Nair,30,male,"['Stroke rehabilitation', 'Asthma']",daily,average,monitored
+CP-P045,Radha Nair,39,other,"['Arrhythmia', 'Hypertension', 'Type 2 Diabetes']",daily,average,monitored
+CP-P046,Anika Verma,70,other,['Arrhythmia'],q6h,poor,monitored
+CP-P047,Ishaan Sharma,57,other,['Palliative care'],q8h,strong,discharged
+CP-P048,Kabir Reddy,69,female,"['Congestive heart failure', 'COPD']",q6h,poor,paused
+CP-P049,Meera Joshi,53,female,"['COPD', 'Asthma']",daily,average,discharged
+CP-P050,Myra Naik,76,female,['Post-operative recovery'],q8h,average,paused
+CP-P051,Rudra Verma,69,male,"['Asthma', 'Congestive heart failure']",q4h,strong,monitored
+CP-P052,Ananya Pillai,72,male,"['Stroke rehabilitation', 'Palliative care']",q8h,strong,discharged
+CP-P053,Radha Patil,53,female,['General frailty'],q8h,strong,discharged
+CP-P054,Arjun Das,42,other,"['Congestive heart failure', 'Hypertension']",daily,strong,monitored
+CP-P055,Pooja Bhat,30,female,"['COPD', 'Arrhythmia']",q8h,average,monitored
+CP-P056,Advik Gupta,47,other,['Chronic kidney disease'],q6h,strong,discharged
+CP-P057,Aarav Rao,80,male,"['Type 2 Diabetes', 'Arrhythmia']",q6h,strong,monitored
+CP-P058,Ananya Menon,65,male,['Type 2 Diabetes'],q4h,poor,paused
+CP-P059,Ishaan Iyer,45,male,"['Stroke rehabilitation', 'Type 2 Diabetes']",q6h,strong,monitored
+CP-P060,Vihaan Menon,72,male,"['Palliative care', 'Type 2 Diabetes']",q4h,strong,monitored
+CP-P061,Karan Mehta,55,male,"['General frailty', 'Arrhythmia']",daily,strong,monitored
+CP-P062,Arjun Singh,61,other,"['Chronic kidney disease', 'Type 2 Diabetes']",daily,strong,paused
+CP-P063,Radha Gupta,28,male,"['COPD', 'Congestive heart failure']",q8h,poor,discharged
+CP-P064,Aarav Deshpande,57,female,"['General frailty', 'Type 2 Diabetes', 'Arrhythmia']",daily,strong,discharged
+CP-P065,Radha Iyer,38,other,"['Arrhythmia', 'General frailty', 'Post-operative recovery']",q6h,poor,paused
+CP-P066,Aarav Kadam,37,other,"['Chronic kidney disease', 'Palliative care']",q4h,average,paused
+CP-P067,Aarav Menon,49,male,"['COPD', 'Asthma', 'General frailty']",q8h,average,discharged
+CP-P068,Nisha Mehta,91,other,"['Hypertension', 'Post-operative recovery']",q6h,average,monitored
+CP-P069,Nisha Joshi,64,female,"['Arrhythmia', 'Stroke rehabilitation']",daily,poor,paused
+CP-P070,Ira Naik,46,other,['COPD'],q8h,strong,paused
+CP-P071,Rudra Mehta,76,other,"['COPD', 'General frailty']",q4h,strong,monitored
+CP-P072,Pooja Mehta,89,female,"['Palliative care', 'COPD']",q6h,poor,discharged
+CP-P073,Lakshmi Patil,81,male,"['Asthma', 'Chronic kidney disease']",q8h,average,monitored
+CP-P074,Sneha Patil,68,other,"['Type 2 Diabetes', 'Post-operative recovery']",q8h,strong,monitored
+CP-P075,Saanvi Joshi,65,female,"['COPD', 'Chronic kidney disease', 'Congestive heart failure']",daily,average,discharged
+CP-P076,Kabir Mehta,65,other,"['COPD', 'Arrhythmia']",q6h,poor,paused
+CP-P077,Myra Das,40,other,"['General frailty', 'Chronic kidney disease']",q6h,poor,monitored
+CP-P078,Arjun Joshi,62,female,['Hypertension'],q6h,poor,monitored
+CP-P079,Arjun Mehta,33,female,"['Congestive heart failure', 'Type 2 Diabetes']",q8h,poor,discharged
+CP-P080,Diya Kadam,71,male,"['General frailty', 'Palliative care', 'Hypertension']",q6h,average,paused
+CP-P081,Ayaan Joshi,76,other,['General frailty'],q6h,strong,discharged
+CP-P082,Saanvi Verma,34,female,['Type 2 Diabetes'],daily,average,discharged
+CP-P083,Sneha Kulkarni,87,male,"['Arrhythmia', 'Congestive heart failure', 'Hypertension']",q8h,average,paused
+CP-P084,Rohan Iyer,26,other,"['General frailty', 'Arrhythmia']",q6h,average,paused
+CP-P085,Advik Iyer,92,other,"['Post-operative recovery', 'Hypertension']",q8h,strong,discharged
+CP-P086,Saanvi Iyer,79,female,"['Type 2 Diabetes', 'Congestive heart failure']",q8h,average,monitored
+CP-P087,Kavya Bhat,40,other,"['Hypertension', 'Congestive heart failure', 'COPD']",q8h,strong,monitored
+CP-P088,Ira Das,45,male,['Chronic kidney disease'],q6h,average,paused
+CP-P089,Vivaan Mehta,70,male,['Arrhythmia'],daily,poor,paused
+CP-P090,Navya Deshpande,88,other,['Asthma'],q6h,strong,paused
+CP-P091,Aarav Bhat,49,male,['Asthma'],q6h,strong,discharged
+CP-P092,Myra Bhat,25,male,"['Post-operative recovery', 'Palliative care', 'Chronic kidney disease']",daily,average,paused
+CP-P093,Meera Bhat,82,other,"['Congestive heart failure', 'Type 2 Diabetes']",q4h,strong,paused
+CP-P094,Anika Verma,64,male,['Asthma'],q8h,average,discharged
+CP-P095,Kabir Kadam,76,female,"['Palliative care', 'Congestive heart failure']",q6h,average,discharged
+CP-P096,Vivaan Nair,65,female,['Palliative care'],daily,strong,paused
+CP-P097,Pooja Naik,55,female,['Chronic kidney disease'],daily,strong,monitored
+CP-P098,Devansh Das,57,female,['Type 2 Diabetes'],q8h,strong,paused
+CP-P099,Vikram Pillai,87,female,['General frailty'],q4h,strong,monitored
+CP-P100,Anika Mehta,76,other,"['COPD', 'Chronic kidney disease']",q8h,strong,monitored

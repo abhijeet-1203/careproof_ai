@@ -1,0 +1,51 @@
+code,name,category,patient_id,status,calibration_due,next_maintenance
+CP-E001,Portable ECG Device,ecg_device,1,operational,2027-10-13,2027-04-18
+CP-E002,Digital BP Monitor,bp_monitor,2,operational,2027-07-18,2027-05-05
+CP-E003,Digital Clinical Thermometer,thermometer,3,operational,2027-11-10,2027-03-13
+CP-E004,Digital BP Monitor,bp_monitor,4,calibration_expired,2026-08-22,2027-01-15
+CP-E005,Blood Glucose Monitor,glucose_monitor,4,operational,2027-06-19,2027-01-08
+CP-E006,Oxygen Concentrator 5L,oxygen_concentrator,5,maintenance_due,2027-11-08,2026-12-11
+CP-E007,Digital BP Monitor,bp_monitor,6,operational,2027-10-03,2027-03-24
+CP-E008,Oxygen Concentrator 5L,oxygen_concentrator,6,operational,2027-06-01,2027-04-12
+CP-E009,Compressor Nebuliser,nebuliser,7,operational,2027-06-04,2027-03-23
+CP-E010,Digital Clinical Thermometer,thermometer,8,maintenance_due,2027-08-31,2026-11-06
+CP-E011,Compressor Nebuliser,nebuliser,9,operational,2027-06-07,2027-01-27
+CP-E012,Portable ECG Device,ecg_device,10,operational,2027-06-07,2027-03-27
+CP-E013,Oxygen Concentrator 5L,oxygen_concentrator,11,operational,2027-11-17,2027-01-13
+CP-E014,Digital Clinical Thermometer,thermometer,12,operational,2027-07-18,2027-02-27
+CP-E015,Oxygen Concentrator 5L,oxygen_concentrator,13,operational,2027-08-22,2027-02-13
+CP-E016,Oxygen Concentrator 5L,oxygen_concentrator,14,operational,2027-11-10,2027-04-21
+CP-E017,Oxygen Concentrator 5L,oxygen_concentrator,15,maintenance_due,2027-08-05,2026-12-09
+CP-E018,Digital BP Monitor,bp_monitor,16,maintenance_due,2027-10-26,2026-11-29
+CP-E019,Oxygen Concentrator 5L,oxygen_concentrator,17,operational,2027-07-15,2027-03-09
+CP-E020,Digital BP Monitor,bp_monitor,18,calibration_expired,2026-11-18,2027-04-30
+CP-E021,Portable ECG Device,ecg_device,19,operational,2027-08-10,2027-05-14
+CP-E022,Fingertip Pulse Oximeter,pulse_oximeter,21,operational,2027-07-12,2027-05-13
+CP-E023,Portable ECG Device,ecg_device,22,operational,2027-10-28,2027-04-22
+CP-E024,Portable ECG Device,ecg_device,23,operational,2027-06-29,2027-03-25
+CP-E025,Compressor Nebuliser,nebuliser,24,operational,2027-10-21,2027-01-26
+CP-E026,Portable ECG Device,ecg_device,25,operational,2027-11-08,2027-02-14
+CP-E027,Oxygen Concentrator 5L,oxygen_concentrator,25,operational,2027-09-10,2027-04-06
+CP-E028,Blood Glucose Monitor,glucose_monitor,26,operational,2027-10-14,2027-03-18
+CP-E029,Digital Clinical Thermometer,thermometer,27,operational,2027-09-24,2027-04-15
+CP-E030,Digital BP Monitor,bp_monitor,28,maintenance_due,2027-10-14,2026-12-09
+CP-E031,Digital BP Monitor,bp_monitor,29,operational,2027-07-22,2027-05-10
+CP-E032,Digital BP Monitor,bp_monitor,30,calibration_expired,2026-11-01,2027-03-31
+CP-E033,Oxygen Concentrator 5L,oxygen_concentrator,31,operational,2027-06-05,2027-02-27
+CP-E034,Digital BP Monitor,bp_monitor,32,operational,2027-09-21,2027-03-06
+CP-E035,Digital BP Monitor,bp_monitor,33,operational,2027-09-01,2027-05-14
+CP-E036,Oxygen Concentrator 5L,oxygen_concentrator,34,operational,2027-10-21,2027-05-04
+CP-E037,Digital BP Monitor,bp_monitor,35,operational,2027-09-30,2027-02-08
+CP-E038,Blood Glucose Monitor,glucose_monitor,35,maintenance_due,2027-09-12,2026-11-05
+CP-E039,Digital BP Monitor,bp_monitor,36,operational,2027-08-18,2027-05-10
+CP-E040,Oxygen Concentrator 5L,oxygen_concentrator,36,operational,2027-06-27,2027-02-16
+CP-E041,Digital BP Monitor,bp_monitor,37,operational,2027-07-22,2027-01-31
+CP-E042,Digital BP Monitor,bp_monitor,38,maintenance_due,2027-07-05,2026-12-04
+CP-E043,Digital BP Monitor,bp_monitor,39,operational,2027-10-28,2027-05-05
+CP-E044,Blood Glucose Monitor,glucose_monitor,40,operational,2027-06-23,2027-02-10
+CP-E045,Oxygen Concentrator 5L,oxygen_concentrator,41,operational,2027-08-11,2027-01-02
+CP-E046,Digital Clinical Thermometer,thermometer,42,calibration_expired,2026-11-21,2027-01-02
+CP-E047,Compressor Nebuliser,nebuliser,43,operational,2027-09-04,2027-04-27
+CP-E048,Oxygen Concentrator 5L,oxygen_concentrator,,maintenance_due,2027-05-12,2027-03-04
+CP-E049,Digital Clinical Thermometer,thermometer,,maintenance_due,2027-12-15,2027-07-27
+CP-E050,Fingertip Pulse Oximeter,pulse_oximeter,,operational,2027-03-12,2027-06-22

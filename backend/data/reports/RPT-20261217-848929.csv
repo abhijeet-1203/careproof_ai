@@ -1,0 +1,109 @@
+# CareProof AI report,Equipment safety report
+# report_id,RPT-20261217-848929
+# generated_at,2026-12-17T07:18:14.126639Z
+# generated_by,Aarav Kulkarni (Admin) (admin@careproof.local) [admin]
+# dataset_type,SYNTHETIC DEMO (simulated observations present)
+# methodology_version,careproof-standard-1.0-proposed
+# model_version,1.0.0
+# data_completeness,50 equipment records; 20 verified recent services
+# limitations,All patient data and model outputs in this deployment are SYNTHETIC (demonstration mode).; The CareProof Standard is a proposed framework and has not been independently validated; it is not a certification.; ML outputs are decision-support signals trained on simulated labels; no clinical accuracy is claimed.; Associations reported here are not evidence of causation.; Device status reflects records in this system; physical verification is required.
+# notice,DEMONSTRATION MODE - ALL PATIENT DATA AND MODEL OUTPUTS ARE SYNTHETIC. NOT FOR CLINICAL USE.
+# methodology,"Equipment register status derived from verified calibration, preventive maintenance, inspection and fault records."
+# source_references,Evidence library empty
+
+## Summary
+Devices registered: 50 | Operational: 37 (74%) | Flagged: 13
+Connectivity is never treated as proof of calibration or measurement accuracy; only verified service records count.
+"Status counts: calibration_expired=4, maintenance_due=9, operational=37"
+
+## Devices flagged for action
+Code,Equipment,Patient,Issue,Action required
+CP-E004,Digital BP Monitor,CP-P004,calibration_expired,Do not rely on device readings; calibrate before use.
+CP-E006,Oxygen Concentrator 5L,CP-P005,maintenance_due,Schedule preventive maintenance.
+CP-E010,Digital Clinical Thermometer,CP-P008,maintenance_due,Schedule preventive maintenance.
+CP-E017,Oxygen Concentrator 5L,CP-P015,maintenance_due,Schedule preventive maintenance.
+CP-E018,Digital BP Monitor,CP-P016,maintenance_due,Schedule preventive maintenance.
+CP-E020,Digital BP Monitor,CP-P018,calibration_expired,Do not rely on device readings; calibrate before use.
+CP-E030,Digital BP Monitor,CP-P028,maintenance_due,Schedule preventive maintenance.
+CP-E032,Digital BP Monitor,CP-P030,calibration_expired,Do not rely on device readings; calibrate before use.
+CP-E038,Blood Glucose Monitor,CP-P035,maintenance_due,Schedule preventive maintenance.
+CP-E042,Digital BP Monitor,CP-P038,maintenance_due,Schedule preventive maintenance.
+CP-E046,Digital Clinical Thermometer,CP-P042,calibration_expired,Do not rely on device readings; calibrate before use.
+CP-E048,Oxygen Concentrator 5L,unassigned,maintenance_due,Schedule preventive maintenance.
+CP-E049,Digital Clinical Thermometer,unassigned,maintenance_due,Schedule preventive maintenance.
+
+## Equipment register
+Code,Equipment,Category,Patient,Status,Condition,Calibration due,Next maintenance,Last inspection
+CP-E001,Portable ECG Device,ecg_device,CP-P001,operational,good,2027-10-13,2027-04-18,2026-11-17
+CP-E002,Digital BP Monitor,bp_monitor,CP-P002,operational,good,2027-07-18,2027-05-05,2026-10-29
+CP-E003,Digital Clinical Thermometer,thermometer,CP-P003,operational,good,2027-11-10,2027-03-13,2026-12-05
+CP-E004,Digital BP Monitor,bp_monitor,CP-P004,calibration_expired,fair,2026-08-22,2027-01-15,2026-11-14
+CP-E005,Blood Glucose Monitor,glucose_monitor,CP-P004,operational,poor,2027-06-19,2027-01-08,2026-10-28
+CP-E006,Oxygen Concentrator 5L,oxygen_concentrator,CP-P005,maintenance_due,fair,2027-11-08,2026-12-11,2026-12-05
+CP-E007,Digital BP Monitor,bp_monitor,CP-P006,operational,fair,2027-10-03,2027-03-24,2026-12-05
+CP-E008,Oxygen Concentrator 5L,oxygen_concentrator,CP-P006,operational,good,2027-06-01,2027-04-12,2026-11-30
+CP-E009,Compressor Nebuliser,nebuliser,CP-P007,operational,fair,2027-06-04,2027-03-23,2026-11-20
+CP-E010,Digital Clinical Thermometer,thermometer,CP-P008,maintenance_due,fair,2027-08-31,2026-11-06,2026-11-26
+CP-E011,Compressor Nebuliser,nebuliser,CP-P009,operational,good,2027-06-07,2027-01-27,2026-10-10
+CP-E012,Portable ECG Device,ecg_device,CP-P010,operational,fair,2027-06-07,2027-03-27,2026-10-16
+CP-E013,Oxygen Concentrator 5L,oxygen_concentrator,CP-P011,operational,good,2027-11-17,2027-01-13,2026-10-24
+CP-E014,Digital Clinical Thermometer,thermometer,CP-P012,operational,good,2027-07-18,2027-02-27,2026-11-22
+CP-E015,Oxygen Concentrator 5L,oxygen_concentrator,CP-P013,operational,good,2027-08-22,2027-02-13,2026-10-25
+CP-E016,Oxygen Concentrator 5L,oxygen_concentrator,CP-P014,operational,good,2027-11-10,2027-04-21,2026-11-21
+CP-E017,Oxygen Concentrator 5L,oxygen_concentrator,CP-P015,maintenance_due,good,2027-08-05,2026-12-09,2026-11-06
+CP-E018,Digital BP Monitor,bp_monitor,CP-P016,maintenance_due,good,2027-10-26,2026-11-29,2026-10-12
+CP-E019,Oxygen Concentrator 5L,oxygen_concentrator,CP-P017,operational,good,2027-07-15,2027-03-09,2026-12-01
+CP-E020,Digital BP Monitor,bp_monitor,CP-P018,calibration_expired,poor,2026-11-18,2027-04-30,2026-11-09
+CP-E021,Portable ECG Device,ecg_device,CP-P019,operational,good,2027-08-10,2027-05-14,2026-10-20
+CP-E022,Fingertip Pulse Oximeter,pulse_oximeter,CP-P021,operational,good,2027-07-12,2027-05-13,2026-11-24
+CP-E023,Portable ECG Device,ecg_device,CP-P022,operational,fair,2027-10-28,2027-04-22,2026-11-17
+CP-E024,Portable ECG Device,ecg_device,CP-P023,operational,good,2027-06-29,2027-03-25,2026-11-07
+CP-E025,Compressor Nebuliser,nebuliser,CP-P024,operational,fair,2027-10-21,2027-01-26,2026-11-06
+CP-E026,Portable ECG Device,ecg_device,CP-P025,operational,good,2027-11-08,2027-02-14,2026-11-07
+CP-E027,Oxygen Concentrator 5L,oxygen_concentrator,CP-P025,operational,good,2027-09-10,2027-04-06,2026-12-10
+CP-E028,Blood Glucose Monitor,glucose_monitor,CP-P026,operational,fair,2027-10-14,2027-03-18,2026-10-17
+CP-E029,Digital Clinical Thermometer,thermometer,CP-P027,operational,good,2027-09-24,2027-04-15,2026-10-11
+CP-E030,Digital BP Monitor,bp_monitor,CP-P028,maintenance_due,good,2027-10-14,2026-12-09,2026-12-09
+CP-E031,Digital BP Monitor,bp_monitor,CP-P029,operational,good,2027-07-22,2027-05-10,2026-10-23
+CP-E032,Digital BP Monitor,bp_monitor,CP-P030,calibration_expired,fair,2026-11-01,2027-03-31,2026-10-29
+CP-E033,Oxygen Concentrator 5L,oxygen_concentrator,CP-P031,operational,good,2027-06-05,2027-02-27,2026-11-16
+CP-E034,Digital BP Monitor,bp_monitor,CP-P032,operational,good,2027-09-21,2027-03-06,2026-11-03
+CP-E035,Digital BP Monitor,bp_monitor,CP-P033,operational,fair,2027-09-01,2027-05-14,2026-10-23
+CP-E036,Oxygen Concentrator 5L,oxygen_concentrator,CP-P034,operational,good,2027-10-21,2027-05-04,2026-12-04
+CP-E037,Digital BP Monitor,bp_monitor,CP-P035,operational,good,2027-09-30,2027-02-08,2026-11-12
+CP-E038,Blood Glucose Monitor,glucose_monitor,CP-P035,maintenance_due,good,2027-09-12,2026-11-05,2026-10-22
+CP-E039,Digital BP Monitor,bp_monitor,CP-P036,operational,good,2027-08-18,2027-05-10,2026-11-04
+CP-E040,Oxygen Concentrator 5L,oxygen_concentrator,CP-P036,operational,poor,2027-06-27,2027-02-16,2026-10-31
+CP-E041,Digital BP Monitor,bp_monitor,CP-P037,operational,good,2027-07-22,2027-01-31,2026-10-13
+CP-E042,Digital BP Monitor,bp_monitor,CP-P038,maintenance_due,good,2027-07-05,2026-12-04,2026-10-21
+CP-E043,Digital BP Monitor,bp_monitor,CP-P039,operational,good,2027-10-28,2027-05-05,2026-10-31
+CP-E044,Blood Glucose Monitor,glucose_monitor,CP-P040,operational,fair,2027-06-23,2027-02-10,2026-10-11
+CP-E045,Oxygen Concentrator 5L,oxygen_concentrator,CP-P041,operational,good,2027-08-11,2027-01-02,2026-12-08
+CP-E046,Digital Clinical Thermometer,thermometer,CP-P042,calibration_expired,good,2026-11-21,2027-01-02,2026-11-11
+CP-E047,Compressor Nebuliser,nebuliser,CP-P043,operational,good,2027-09-04,2027-04-27,2026-10-30
+CP-E048,Oxygen Concentrator 5L,oxygen_concentrator,unassigned,maintenance_due,good,2027-05-12,2027-03-04,2026-11-26
+CP-E049,Digital Clinical Thermometer,thermometer,unassigned,maintenance_due,fair,2027-12-15,2027-07-27,2026-12-08
+CP-E050,Fingertip Pulse Oximeter,pulse_oximeter,unassigned,operational,good,2027-03-12,2027-06-22,2026-12-10
+
+## Recent service history
+Date,Device,Service,Outcome,Verified,Performed by
+2026-12-10,CP-E027,inspection,passed,yes,Field Service Engineer
+2026-12-10,CP-E050,inspection,passed,yes,Field Service Engineer
+2026-12-09,CP-E030,inspection,passed,yes,Field Service Engineer
+2026-12-08,CP-E045,inspection,passed,yes,Field Service Engineer
+2026-12-08,CP-E049,inspection,passed,yes,Field Service Engineer
+2026-12-05,CP-E003,inspection,passed,yes,Field Service Engineer
+2026-12-05,CP-E006,inspection,passed,yes,Field Service Engineer
+2026-12-05,CP-E007,inspection,passed,yes,Field Service Engineer
+2026-12-04,CP-E036,inspection,passed,yes,Field Service Engineer
+2026-12-01,CP-E019,inspection,passed,yes,Field Service Engineer
+2026-11-30,CP-E008,inspection,passed,yes,Field Service Engineer
+2026-11-26,CP-E010,inspection,passed,yes,Field Service Engineer
+2026-11-26,CP-E048,inspection,passed,yes,Field Service Engineer
+2026-11-24,CP-E022,inspection,passed,yes,Field Service Engineer
+2026-11-22,CP-E014,inspection,passed,yes,Field Service Engineer
+2026-11-21,CP-E016,inspection,passed,yes,Field Service Engineer
+2026-11-20,CP-E009,inspection,passed,yes,Field Service Engineer
+2026-11-17,CP-E013,calibration,passed,yes,Biomedical Engineering Cell
+2026-11-17,CP-E001,inspection,passed,yes,Field Service Engineer
+2026-11-17,CP-E023,inspection,passed,yes,Field Service Engineer

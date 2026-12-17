@@ -1,0 +1,15 @@
+services:
+  careproof:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      CAREPROOF_DB_URL: sqlite:////app/backend/data/careproof.db
+      CAREPROOF_JWT_SECRET: ${CAREPROOF_JWT_SECRET:-change-me-in-production}
+    volumes:
+      - careproof_data:/app/backend/data
+      - careproof_reports:/app/backend/data/reports
+    restart: unless-stopped
+volumes:
+  careproof_data:
+  careproof_reports:

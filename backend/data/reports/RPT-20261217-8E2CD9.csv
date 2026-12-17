@@ -1,0 +1,29 @@
+# CareProof AI report,Patient risk history - CP-P001
+# report_id,RPT-20261217-8E2CD9
+# generated_at,2026-12-17T07:18:14.258413Z
+# generated_by,Aarav Kulkarni (Admin) (admin@careproof.local) [admin]
+# dataset_type,SYNTHETIC DEMO (simulated observations present)
+# methodology_version,careproof-standard-1.0-proposed
+# model_version,1.0.0
+# data_completeness,2 stored assessments
+# limitations,All patient data and model outputs in this deployment are SYNTHETIC (demonstration mode).; The CareProof Standard is a proposed framework and has not been independently validated; it is not a certification.; ML outputs are decision-support signals trained on simulated labels; no clinical accuracy is claimed.; Associations reported here are not evidence of causation.
+# notice,DEMONSTRATION MODE - ALL PATIENT DATA AND MODEL OUTPUTS ARE SYNTHETIC. NOT FOR CLINICAL USE.
+# methodology,Chronological list of stored risk-model assessments (RandomForest classifier + IsolationForest anomaly score + trend and missingness rules) on the synthetic-trained model.
+
+## Patient
+CP-P001 - [Synthetic] Karan Mehta | Conditions: Arrhythmia
+"Simulated-label reference: 0 = normal monitoring, 1 = needs clinical review, 2 = urgent escalation review (simulation rules, not diagnoses)."
+
+## Risk assessment history
+Assessed,Risk level,Risk score,P(urgent),Anomaly,Trend,Monitoring flags,Source
+2026-12-17 07:18,urgent,0.97,0.948,yes,stable,-,synthetic_seed
+2026-12-17 07:14,urgent,0.99,0.985,yes,stable,-,synthetic_seed
+
+## Top contributing factors of the latest assessment (SHAP where available)
+Factor,Value,Contribution,Direction
+SpO2 – latest value,87.3,0.1061,increases risk
+SpO2 – change from baseline,-8.7,0.0821,increases risk
+SpO2 – window minimum,87.3,0.0656,increases risk
+Respiratory rate – change from baseline,7.0,0.0523,increases risk
+Temperature – change from baseline,1.2,0.0459,increases risk
+SpO2 – window mean,87.65,0.0416,increases risk

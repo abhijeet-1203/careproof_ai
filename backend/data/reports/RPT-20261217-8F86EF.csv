@@ -1,0 +1,82 @@
+# CareProof AI report,CareProof assessment report - CP-P001
+# report_id,RPT-20261217-8F86EF
+# generated_at,2026-12-17T07:18:13.930753Z
+# generated_by,Aarav Kulkarni (Admin) (admin@careproof.local) [admin]
+# dataset_type,SYNTHETIC DEMO (simulated observations present)
+# methodology_version,careproof-standard-1.0-proposed
+# model_version,1.0.0
+# data_completeness,Evidence completeness 100% of applicable indicator weight
+# limitations,All patient data and model outputs in this deployment are SYNTHETIC (demonstration mode).; The CareProof Standard is a proposed framework and has not been independently validated; it is not a certification.; ML outputs are decision-support signals trained on simulated labels; no clinical accuracy is claimed.; Associations reported here are not evidence of causation.
+# notice,DEMONSTRATION MODE - ALL PATIENT DATA AND MODEL OUTPUTS ARE SYNTHETIC. NOT FOR CLINICAL USE.
+# methodology,"CareProof Standard v1.0 (proposed): 5 pillars, weighted indicators, observed/required scoring, inverse scoring for negative indicators, missing evidence = 0, critical safety gates."
+
+## Assessment summary
+Patient: CP-P001 - [Synthetic] Karan Mehta | Period: 2026-11-17 to 2026-12-17
+CareProof score: 90.10 / 100 | Gate status: BLOCKED | Evidence completeness: 100%
+Provisional interpretation: Critical safety gate BLOCKED - 1 critical indicator(s) below 50% of weight (NOT a certification)
+Critical safety gate: a critical indicator below 50% of its weight blocks the provisional band regardless of the average score.
+"Scoring: positive indicator = min(observed/required,1) x weight; negative = max(0,1-observed/required) x weight; missing evidence = 0; N/A excluded with pillar weight redistributed."
+
+## Pillar scores
+Pillar,Score,Max,Achieved %,Applicable indicators,Missing evidence
+Patient Safety,14.39,20.0,72%,4/4,0
+Equipment Reliability,20.0,20.0,100%,4/4,0
+Caregiver Competency,20.0,20.0,100%,4/4,0
+Clinical Monitoring,17.78,20.0,89%,4/4,0
+Patient Outcomes & Experience,17.93,20.0,90%,4/4,0
+
+## Critical safety failures
+Code,Indicator,Score,Max,Evidence,Finding
+SAF-04,Emergency preparedness & safety checks,0.0,5.0,verified,0/6 visits completed emergency-kit check and safety checklist >=80%
+
+## Indicator-level scores
+Code,Indicator,Weight,Observed,Required,Score,Evidence,Orientation,Critical
+SAF-01,Infection prevention compliance,5.0,1.0,0.95,5.0,verified,positive,
+SAF-02,Medication administration documentation,5.0,0.833,0.95,4.39,verified,positive,
+SAF-03,Patient identification verification,5.0,1.0,1.0,5.0,verified,positive,
+SAF-04,Emergency preparedness & safety checks,5.0,0.0,1.0,0.0,verified,positive,YES
+EQP-01,Equipment registration completeness,4.0,1.0,1.0,4.0,verified,positive,
+EQP-02,Calibration validity,6.0,1.0,1.0,6.0,verified,positive,YES
+EQP-03,Preventive maintenance on schedule,4.0,1.0,1.0,4.0,verified,positive,
+EQP-04,Functional inspection & fault management,6.0,1.0,1.0,6.0,verified,positive,YES
+CRG-01,Verified qualifications,5.0,1.0,1.0,5.0,verified,positive,YES
+CRG-02,Mandatory training completion,5.0,1.0,1.0,5.0,verified,positive,
+CRG-03,Validated practical skill assessment,6.0,1.0,0.8,6.0,verified,positive,YES
+CRG-04,Knowledge assessment (theory),4.0,0.894,0.8,4.0,verified,positive,
+MON-01,Vital-sign monitoring adherence,6.0,0.967,0.9,6.0,verified,positive,
+MON-02,Observation completeness,5.0,1.0,0.95,5.0,verified,positive,
+MON-03,Data freshness & timeliness,4.0,1.0,0.95,4.0,verified,positive,
+MON-04,Abnormal-reading response & escalation compliance,5.0,0.5,0.9,2.78,verified,positive,YES
+OUT-01,Patient satisfaction,4.0,0.74,0.8,3.7,verified,positive,
+OUT-02,Documented adverse events,4.0,0.0,2.0,4.0,verified,negative,
+OUT-03,Unplanned hospital transfers,4.0,0.0,2.0,4.0,verified,negative,
+OUT-04,Care-plan adherence & continuity,8.0,0.701,0.9,6.23,verified,positive,
+
+## Improvement recommendations
+Priority,Indicator,Recommendation
+SAF-04,Emergency preparedness & safety checks,Complete emergency kit checks and emergency-preparedness drills for every assigned caregiver.
+MON-04,Abnormal-reading response & escalation compliance,Ensure every abnormal reading alert is acknowledged and escalated within the response window.
+OUT-04,Care-plan adherence & continuity,Improve care-plan adherence and documentation continuity.
+SAF-02,Medication administration documentation,Close medication administration documentation gaps; require signed MAR entries.
+
+## Evidence sources
+SAF-01: 6 care process records; 0 infection-control incidents - 6/6 records show infection prevention compliance
+SAF-02: 6 medication documentation entries; 0 medication-error incidents - 5/6 medication administrations documented
+SAF-03: 6 care process records - 6/6 visits verified the patient's identity
+SAF-04: 6 care process records - 0/6 visits completed emergency-kit check and safety checklist >=80%
+EQP-01: 1 equipment records - 1/1 assigned devices have complete registration data
+"EQP-02: 1 equipment records, verified calibration records - 1/1 devices have valid, verified calibration"
+"EQP-03: 1 equipment records, service history - 1/1 devices have recorded preventive maintenance and a future due date"
+"EQP-04: 1 equipment records, fault reports - 1/1 devices are in operational status with a recent inspection and no open fault"
+CRG-01: caregiver CP-C001 qualification records - 1/1 recorded qualifications are verified
+CRG-02: 9 training records for caregiver CP-C001 - 9/9 required training categories current (not expired)
+"CRG-03: 9 practical assessments for caregiver CP-C001 - 9/9 categories have a validated practical assessment by a qualified assessor (score >=70, not expired)"
+CRG-04: 9 knowledge quizzes for caregiver CP-C001 - Mean latest knowledge score 89.4% across 9 categories
+MON-01: 29 observations vs 30 expected from cadence daily - Monitoring adherence 29/30 expected observations
+MON-02: 29 observations - 29/29 observations contain every required parameter
+MON-03: 29 observations timestamps - 29/29 observations received within 20 min of measurement
+MON-04: 2 abnormal-reading alerts - 1/2 abnormal-reading alerts acknowledged/resolved within 4 hours
+OUT-01: outcome record 2026-11-17 to 2026-12-17 - Patient satisfaction 7.4/10
+OUT-02: outcome record - 0 documented adverse event(s) in the period (inverse-scored)
+OUT-03: outcome record - 0 unplanned hospital transfer(s) in the period (inverse-scored)
+OUT-04: outcome record; care process records - Care-plan adherence 72%; documentation completeness 67%

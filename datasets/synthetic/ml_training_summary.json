@@ -1,0 +1,11 @@
+{
+  "rows": 4811,
+  "class_balance": {
+    "normal": 4236,
+    "review": 539,
+    "urgent": 36
+  },
+  "selected_classifier": "random_forest",
+  "rf_macro_f1": 0.9697,
+  "lr_macro_f1": 0.8277
+}

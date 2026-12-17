@@ -1,0 +1,49 @@
+# CareProof AI report,Research pilot analysis
+# report_id,RPT-20261217-B4749F
+# generated_at,2026-12-17T07:39:01.286545Z
+# generated_by,Dr. Meera Nair (Clinical Supervisor) (doctor@careproof.local) [doctor]
+# dataset_type,Monitoring dataset (records)
+# methodology_version,careproof-standard-1.0-proposed
+# model_version,1.0.0
+# data_completeness,100 assessments; platform monitoring dataset
+# limitations,"Decision-support prototype: outputs support, and do not replace, qualified clinical judgement.; The CareProof Standard is a proposed framework and has not been independently validated; it is not a certification.; ML outputs are decision-support signals; no clinical accuracy is claimed.; Associations reported here are not evidence of causation.; Pilot analysis is computed on the platform monitoring dataset; it demonstrates the analysis pipeline only.; No ethics approval, consent or real-world sample is represented."
+# notice,CareProof AI - decision-support prototype. Not a substitute for clinical judgement; not for clinical use.
+# methodology,"Descriptive pilot analysis on the platform monitoring dataset: data quality, indicator calculation, score distribution, risk detection, equipment compliance, caregiver competency and associations. Not clinical research findings."
+# source_references,"EV-01: World Health Organization (2021). Global Patient Safety Action Plan 2021–2030. https://www.who.int/publications/i/item/9789240032705; EV-02: World Health Organization (2023). Patient safety (WHO fact sheet). https://www.who.int/news-room/fact-sheets/detail/patient-safety; EV-03: Ministry of Health and Family Welfare, Government of India (2018). National Patient Safety Implementation Framework (2018–2025). https://nhsrcindia.org/sites/default/files/2021-08/National%20Patient%20Safety%20Implementation%20Framework_0.pdf; EV-04: National Accreditation Board for Hospitals and Healthcare Providers (NABH) (2023). NABH Accreditation Standards for Care Homes, 1st Edition. https://portal.nabh.co/images/Standards/31.%20NABH%20Accreditation%20Standards%20for%20Care%20Homes%201st%20Edition%20-%20September%202023.pdf"
+
+## Dataset overview
+"Monitoring dataset: patients=100, vital readings=4901, caregivers=20, equipment=50, incidents=68"
+"Cohort mix (latent tier): average=40, poor=20, strong=40"
+Pilot analytics computed on the platform monitoring dataset; not clinical research findings.
+
+## Pilot quality indicators
+Mean CareProof score: 84.3/100 across 100 patients | Critical gate blocked: 37
+Equipment operational: 37/50 (74%) | Mean caregiver competency: 76.3/100
+
+"## Score by cohort tier (validates spread, not clinical performance)"
+Cohort tier,N,Mean CareProof score,Min,Max
+average,40,85.5,69.58,96.33
+poor,20,64.2,36.14,80.29
+strong,40,93.2,78.35,100.0
+
+## Model evaluation on the monitoring dataset (patient-level held-out split)
+Model,Task,Key metric,Value
+RandomForest,Risk classification,Macro F1 (held-out patients),0.9697
+RandomForest,Risk classification,Accuracy,0.9891
+LogisticRegression (baseline),Risk classification,Macro F1,0.8277
+IsolationForest,Anomaly detection,Recall,1.0
+IsolationForest,Anomaly detection,Precision,0.28
+Trend rules,Gradual deterioration windows,F1,0.6857
+Missingness rules,Injected monitoring gaps,F1,1.0
+
+## Associations (descriptive only - NOT causation)
+"Pearson r, CareProof score vs satisfaction: 0.697 (n=100)"
+"Pearson r, CareProof score vs care-plan adherence: 0.712 (n=100)"
+These associations reflect the dataset design (latent cohort tier) and must not be interpreted as evidence that higher scores cause better outcomes.
+
+## References
+EV-01: World Health Organization (2021). Global Patient Safety Action Plan 2021–2030. https://www.who.int/publications/i/item/9789240032705
+EV-02: World Health Organization (2023). Patient safety (WHO fact sheet). https://www.who.int/news-room/fact-sheets/detail/patient-safety
+"EV-03: Ministry of Health and Family Welfare, Government of India (2018). National Patient Safety Implementation Framework (2018–2025). https://nhsrcindia.org/sites/default/files/2021-08/National%20Patient%20Safety%20Implementation%20Framework_0.pdf"
+"EV-04: National Accreditation Board for Hospitals and Healthcare Providers (NABH) (2023). NABH Accreditation Standards for Care Homes, 1st Edition. https://portal.nabh.co/images/Standards/31.%20NABH%20Accreditation%20Standards%20for%20Care%20Homes%201st%20Edition%20-%20September%202023.pdf"
+EV-05: World Health Organization (2025). Quality health services (WHO fact sheet). https://www.who.int/news-room/fact-sheets/detail/quality-health-services
